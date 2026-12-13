@@ -1,6 +1,6 @@
 # HoyoGift Hub
 
-原神・崩壊：スターレイル・ゼンレスゾーンゼロの交換コードを、公式交換ページのURLおよび Discord 向け Markdown リンクへ変換する静的 Web サイトです。ビルド不要で、そのまま GitHub Pages で公開できます。
+原神・崩壊：スターレイル・ゼンレスゾーンゼロ・プチプラネットの交換コードを、公式交換ページのURLおよび Discord 向け Markdown リンクへ変換する静的 Web サイトです。ビルド不要で、そのまま GitHub Pages で公開できます。
 
 ## 主な機能
 
@@ -22,11 +22,13 @@
 ```text
 .
 ├── index.html          # アプリ本体（画面・使い方・CSP 設定）
+├── favicon.svg         # ブラウザタブ用アイコン
 ├── css/
 │   ├── tokens.css      # デザイントークン（色・余白・フォント定義）
 │   ├── style.css       # 共通コンポーネントスタイル
 │   └── workspace.css   # ワークスペースレイアウト
 ├── js/
+│   ├── theme-init.js   # 初回描画前のテーマ適用（白フラッシュ防止）
 │   ├── safety.js       # 入力・URL・Webhook・JSON の検証と分割処理
 │   ├── delivery.js     # Discord 送信・レート制限・送信済み管理
 │   └── app.js          # UI 制御・状態管理・ローカル保存

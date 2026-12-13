@@ -9,7 +9,8 @@
   const GAMES = Object.freeze({
     zzz:Object.freeze({name:'ゼンレスゾーンゼロ',short:'ゼンゼロ',base:'https://zenless.hoyoverse.com/redemption/gift?code=',minCodeChars:1,maxCodeChars:128}),
     genshin:Object.freeze({name:'原神',short:'原神',base:'https://genshin.hoyoverse.com/ja/gift?code=',minCodeChars:1,maxCodeChars:128}),
-    hsr:Object.freeze({name:'崩壊：スターレイル',short:'スタレ',base:'https://hsr.hoyoverse.com/gift?code=',minCodeChars:1,maxCodeChars:128})
+    hsr:Object.freeze({name:'崩壊：スターレイル',short:'スタレ',base:'https://hsr.hoyoverse.com/gift?code=',minCodeChars:1,maxCodeChars:128}),
+    planet:Object.freeze({name:'プチプラネット',short:'プチプラ',base:'https://planet.hoyoverse.com/ja-jp/redeem?code=',minCodeChars:1,maxCodeChars:128})
   });
   const gameFromBase = base => Object.keys(GAMES).find(k=>GAMES[k].base===base) || '';
   function codeReason(code,game) {

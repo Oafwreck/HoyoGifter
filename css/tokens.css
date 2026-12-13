@@ -1,96 +1,115 @@
+/* HoyoGift Hub — Precision Studio Design Tokens (Light + Dark) */
 :root {
-  color-scheme: dark;
+  color-scheme: light;
 
-  /* Architectural Slate-Black Surfaces */
-  --color-void: #090b0f;
-  --color-paper: #0d1017;
-  --color-sidebar: #0d1017;
-  --color-surface: #121620;
-  --color-surface-elevated: #181e2b;
-  --color-paper-2: #1a202e;
-  --color-paper-3: #242c3d;
-  --color-input: #090b0f;
-  --color-raised: #1c2333;
-  --color-hover: #21293a;
+  /* Core Surfaces — Layered Daylight Studio */
+  --bg-canvas: #f2f1ec;
+  --bg-tray: #e7e5dd;
+  --bg-surface: #ffffff;
+  --bg-surface-glass: rgba(255, 255, 255, 0.82);
+  --bg-elevated: #faf9f6;
+  --bg-subtle: #ebe9e1;
+  --bg-hover: #e1dfd5;
+  --bg-code: #f5f4ef;
+  --bg-ticket: #ffffff;
+  --surface-highlight: rgba(255, 255, 255, 0.85);
+  --dot-grid: rgba(22, 22, 26, 0.045);
 
-  /* Ink & Contrast (WCAG AA/AAA against #0D1017 and #121620) */
-  --color-ink: #f3f5f9;
-  --color-ink-2: #c5ccd9;
-  --color-muted: #8b95a8;
-  --color-placeholder: #687387;
+  /* Ink Hierarchy (WCAG AA/AAA) */
+  --ink-primary: #141519;
+  --ink-secondary: #464752;
+  --ink-muted: #636472;
+  --ink-placeholder: #7a7b89;
 
   /* Structural Hairlines */
-  --color-rule: #232a38;
-  --color-rule-subtle: #1b212d;
-  --color-input-rule: #364156;
-  --color-specular: rgba(255, 255, 255, 0.04);
+  --line-subtle: #e6e4dc;
+  --line-default: #d5d2c8;
+  --line-strong: #b9b5a8;
 
-  /* Brand Default Accent */
-  --color-accent: #a78bfa;
-  --color-accent-hover: #c4b5fd;
-  --color-accent-ink: #120b26;
-  --color-accent-soft: rgba(167, 139, 250, 0.13);
-  --color-focus: #c4b5fd;
+  /* Semantic States */
+  --state-ok: #15803d;
+  --state-ok-ink: #ffffff;
+  --state-ok-soft: #eaf8ef;
+  --state-ok-border: #8ad9a9;
 
-  /* Per-game Identity Palette (High-contrast restrained accents + distinct emblems) */
-  /* Zenless Zone Zero: Electric Citrus */
-  --color-zzz: #d4f542;
-  --color-zzz-hover: #e2fa70;
-  --color-zzz-ink: #111603;
-  --color-zzz-soft: rgba(212, 245, 66, 0.11);
-  --color-zzz-border: rgba(212, 245, 66, 0.45);
+  --state-warn: #9f5a06;
+  --state-warn-soft: #fef5e4;
+  --state-warn-border: #ecc06d;
 
-  /* Genshin Impact: Astra Gold */
-  --color-genshin: #e8c36b;
-  --color-genshin-hover: #f2d48c;
-  --color-genshin-ink: #1a1303;
-  --color-genshin-soft: rgba(232, 195, 107, 0.11);
-  --color-genshin-border: rgba(232, 195, 107, 0.45);
+  --state-err: #c22929;
+  --state-err-ink: #ffffff;
+  --state-err-soft: #fdecec;
+  --state-err-border: #f1a3a3;
 
-  /* Honkai: Star Rail: Cosmic Iris */
-  --color-hsr: #a78bfa;
-  --color-hsr-hover: #c4b5fd;
-  --color-hsr-ink: #120b26;
-  --color-hsr-soft: rgba(167, 139, 250, 0.13);
-  --color-hsr-border: rgba(167, 139, 250, 0.48);
+  /* Discord Brand */
+  --discord-bg: #5865f2;
+  --discord-hover: #4752c4;
+  --discord-ink: #ffffff;
+  --discord-soft: #eef0fe;
+  --discord-border: #b6bdfb;
+  --discord-text: #404eed;
+  --discord-glow: rgba(88, 101, 242, 0.32);
 
-  /* Active Game Theme Tokens (synced dynamically via body[data-game]) */
+  /* Game Signatures — Light Calibrated */
+  /* 1. Zenless Zone Zero: Signal Volt */
+  --color-zzz: #bce800;
+  --color-zzz-hover: #b0dc00;
+  --color-zzz-ink: #131800;
+  --color-zzz-text: #475b00;
+  --color-zzz-soft: #f2f9d2;
+  --color-zzz-border: #bdd830;
+  --color-zzz-glow: rgba(164, 206, 0, 0.34);
+
+  /* 2. Genshin Impact: Astral Gold */
+  --color-genshin: #e5ad38;
+  --color-genshin-hover: #d89e26;
+  --color-genshin-ink: #1c1200;
+  --color-genshin-text: #7d4e00;
+  --color-genshin-soft: #fdf3dc;
+  --color-genshin-border: #deb04d;
+  --color-genshin-glow: rgba(217, 155, 38, 0.34);
+
+  /* 3. Honkai: Star Rail: Cosmic Indigo */
+  --color-hsr: #594ae2;
+  --color-hsr-hover: #493ad1;
+  --color-hsr-ink: #ffffff;
+  --color-hsr-text: #4637c4;
+  --color-hsr-soft: #efebfd;
+  --color-hsr-border: #a79bf2;
+  --color-hsr-glow: rgba(89, 74, 226, 0.34);
+
+  /* 4. Petit Planet: Horizon Teal */
+  --color-planet: #0b7b8a;
+  --color-planet-hover: #086977;
+  --color-planet-ink: #ffffff;
+  --color-planet-text: #086875;
+  --color-planet-soft: #e2f5f8;
+  --color-planet-border: #66c2cf;
+  --color-planet-glow: rgba(11, 123, 138, 0.32);
+
+  /* Dynamic Active Game Tokens */
   --game-accent: var(--color-zzz);
   --game-accent-hover: var(--color-zzz-hover);
   --game-accent-ink: var(--color-zzz-ink);
+  --game-text: var(--color-zzz-text);
   --game-soft: var(--color-zzz-soft);
   --game-border: var(--color-zzz-border);
+  --game-glow: var(--color-zzz-glow);
 
-  /* Semantic States */
-  --color-success: #4ade80;
-  --color-success-ink: #052210;
-  --color-success-soft: rgba(74, 222, 128, 0.12);
-  --color-success-border: rgba(74, 222, 128, 0.36);
-  --color-warning: #fbbf24;
-  --color-warning-soft: rgba(251, 191, 36, 0.12);
-  --color-warning-border: rgba(251, 191, 36, 0.4);
-  --color-error: #f87171;
-  --color-error-ink: #2a0707;
-  --color-error-soft: rgba(248, 113, 113, 0.12);
-  --color-error-border: rgba(248, 113, 113, 0.42);
-
-  /* Discord Brand */
-  --color-discord: #5865f2;
-  --color-discord-hover: #6c77f5;
-  --color-discord-ink: #ffffff;
-  --color-discord-soft: rgba(88, 101, 242, 0.16);
-  --color-discord-border: rgba(88, 101, 242, 0.5);
-
-  /* Elevation & Overlay */
-  --color-overlay: rgba(5, 7, 11, 0.84);
-  --color-shadow: rgba(0, 0, 0, 0.52);
+  /* Elevation & Depth */
+  --overlay-scrim: rgba(15, 16, 22, 0.56);
+  --shadow-xs: 0 1px 2px rgba(20, 21, 25, 0.05), 0 1px 1px rgba(20, 21, 25, 0.03);
+  --shadow-sm: 0 2px 6px rgba(20, 21, 25, 0.05), 0 1px 2px rgba(20, 21, 25, 0.04);
+  --shadow-md: 0 10px 28px -4px rgba(20, 21, 25, 0.11), 0 4px 10px -2px rgba(20, 21, 25, 0.05);
+  --shadow-lg: 0 24px 56px -8px rgba(20, 21, 25, 0.24);
+  --shadow-inset: inset 0 1px 2px rgba(20, 21, 25, 0.07);
 
   /* Typography */
-  --font-display: 'Segoe UI Variable Display', 'Segoe UI', 'Yu Gothic UI', 'Meiryo', system-ui, sans-serif;
-  --font-body: 'Segoe UI Variable Text', 'Segoe UI', 'Yu Gothic UI', 'Meiryo', system-ui, sans-serif;
-  --font-mono: 'Cascadia Code', 'Consolas', ui-monospace, monospace;
+  --font-sans: 'BIZ UDPGothic', 'Hiragino Sans', 'Segoe UI Variable Text', 'Yu Gothic UI', 'Meiryo', system-ui, sans-serif;
+  --font-display: 'BIZ UDPGothic', 'Hiragino Sans', 'Segoe UI Variable Display', 'Yu Gothic UI', 'Meiryo', system-ui, sans-serif;
+  --font-mono: 'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace;
 
-  /* Spacing Scale (4px base) */
+  /* Spacing (4px rhythm) */
   --space-1: 0.25rem;
   --space-2: 0.5rem;
   --space-3: 0.75rem;
@@ -98,51 +117,151 @@
   --space-5: 1.25rem;
   --space-6: 1.5rem;
   --space-8: 2rem;
-  --space-10: 2.5rem;
-  --space-12: 3rem;
 
-  /* Architectural Radius Scale (restrained, sharp utility) */
-  --radius-xs: 4px;
-  --radius-sm: 6px;
-  --radius-md: 10px;
+  /* Radii */
+  --radius-xs: 6px;
+  --radius-sm: 9px;
+  --radius-md: 13px;
+  --radius-lg: 18px;
+  --radius-xl: 20px;
+  --radius-pill: 999px;
 
   /* Motion */
-  --dur-micro: 120ms;
-  --dur-short: 200ms;
+  --dur-fast: 120ms;
+  --dur-base: 200ms;
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
 
   /* Layers */
-  --z-menu: 20;
-  --z-navigation: 30;
+  --z-header: 30;
   --z-modal: 50;
   --z-toast: 60;
   --z-skip: 70;
-
-  /* Legacy aliases */
-  --accent: var(--game-accent);
-  --text3: var(--color-muted);
 }
 
+/* Precision Obsidian Dark Theme */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --bg-canvas: #0d0f14;
+  --bg-tray: #13161f;
+  --bg-surface: #181c26;
+  --bg-surface-glass: rgba(20, 24, 33, 0.82);
+  --bg-elevated: #1e2330;
+  --bg-subtle: #232938;
+  --bg-hover: #2c3346;
+  --bg-code: #11141c;
+  --bg-ticket: #1e2330;
+  --surface-highlight: rgba(255, 255, 255, 0.065);
+  --dot-grid: rgba(255, 255, 255, 0.035);
+
+  --ink-primary: #f3f5fa;
+  --ink-secondary: #c1c6d6;
+  --ink-muted: #9097ab;
+  --ink-placeholder: #70778c;
+
+  --line-subtle: rgba(255, 255, 255, 0.075);
+  --line-default: rgba(255, 255, 255, 0.11);
+  --line-strong: rgba(255, 255, 255, 0.19);
+
+  --state-ok: #4ade80;
+  --state-ok-ink: #04210f;
+  --state-ok-soft: rgba(74, 222, 128, 0.13);
+  --state-ok-border: rgba(74, 222, 128, 0.38);
+
+  --state-warn: #fbbf24;
+  --state-warn-soft: rgba(251, 191, 36, 0.13);
+  --state-warn-border: rgba(251, 191, 36, 0.4);
+
+  --state-err: #f87171;
+  --state-err-ink: #2b0707;
+  --state-err-soft: rgba(248, 113, 113, 0.13);
+  --state-err-border: rgba(248, 113, 113, 0.42);
+
+  --discord-bg: #5865f2;
+  --discord-hover: #6c77f5;
+  --discord-ink: #ffffff;
+  --discord-soft: rgba(88, 101, 242, 0.18);
+  --discord-border: rgba(88, 101, 242, 0.48);
+  --discord-text: #a8b0ff;
+  --discord-glow: rgba(88, 101, 242, 0.42);
+
+  --color-zzz: #ccf238;
+  --color-zzz-hover: #daf760;
+  --color-zzz-ink: #121702;
+  --color-zzz-text: #ccf238;
+  --color-zzz-soft: rgba(204, 242, 56, 0.13);
+  --color-zzz-border: rgba(204, 242, 56, 0.44);
+  --color-zzz-glow: rgba(204, 242, 56, 0.34);
+
+  --color-genshin: #ecc36a;
+  --color-genshin-hover: #f4d389;
+  --color-genshin-ink: #1b1202;
+  --color-genshin-text: #ecc36a;
+  --color-genshin-soft: rgba(236, 195, 106, 0.13);
+  --color-genshin-border: rgba(236, 195, 106, 0.44);
+  --color-genshin-glow: rgba(236, 195, 106, 0.34);
+
+  --color-hsr: #a799ff;
+  --color-hsr-hover: #bdb2ff;
+  --color-hsr-ink: #120c29;
+  --color-hsr-text: #b8acff;
+  --color-hsr-soft: rgba(167, 153, 255, 0.15);
+  --color-hsr-border: rgba(167, 153, 255, 0.48);
+  --color-hsr-glow: rgba(167, 153, 255, 0.38);
+
+  --color-planet: #56d4e6;
+  --color-planet-hover: #79e0ef;
+  --color-planet-ink: #04181c;
+  --color-planet-text: #65dced;
+  --color-planet-soft: rgba(86, 212, 230, 0.14);
+  --color-planet-border: rgba(86, 212, 230, 0.45);
+  --color-planet-glow: rgba(86, 212, 230, 0.36);
+
+  --overlay-scrim: rgba(4, 6, 10, 0.78);
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.32);
+  --shadow-md: 0 14px 34px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 28px 64px rgba(0, 0, 0, 0.68);
+  --shadow-inset: inset 0 1px 3px rgba(0, 0, 0, 0.45);
+}
+
+/* Game Identity Propagation */
 body[data-game="zzz"] {
   --game-accent: var(--color-zzz);
   --game-accent-hover: var(--color-zzz-hover);
   --game-accent-ink: var(--color-zzz-ink);
+  --game-text: var(--color-zzz-text);
   --game-soft: var(--color-zzz-soft);
   --game-border: var(--color-zzz-border);
+  --game-glow: var(--color-zzz-glow);
 }
 
 body[data-game="genshin"] {
   --game-accent: var(--color-genshin);
   --game-accent-hover: var(--color-genshin-hover);
   --game-accent-ink: var(--color-genshin-ink);
+  --game-text: var(--color-genshin-text);
   --game-soft: var(--color-genshin-soft);
   --game-border: var(--color-genshin-border);
+  --game-glow: var(--color-genshin-glow);
 }
 
 body[data-game="hsr"] {
   --game-accent: var(--color-hsr);
   --game-accent-hover: var(--color-hsr-hover);
   --game-accent-ink: var(--color-hsr-ink);
+  --game-text: var(--color-hsr-text);
   --game-soft: var(--color-hsr-soft);
   --game-border: var(--color-hsr-border);
+  --game-glow: var(--color-hsr-glow);
+}
+
+body[data-game="planet"] {
+  --game-accent: var(--color-planet);
+  --game-accent-hover: var(--color-planet-hover);
+  --game-accent-ink: var(--color-planet-ink);
+  --game-text: var(--color-planet-text);
+  --game-soft: var(--color-planet-soft);
+  --game-border: var(--color-planet-border);
+  --game-glow: var(--color-planet-glow);
 }
